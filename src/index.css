@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1e1e1e;
+  --color-ink-soft: #2a2b28;
+  --color-sand: #f2f0ec;
+  --color-sand-2: #e9e5dd;
+  --color-teal: #3f524f;
+  --color-teal-dark: #2c3a37;
+  --color-teal-light: #5d7772;
+  --color-leather: #846349;
+  --color-leather-light: #a5825f;
+  --color-tan: #c6b29a;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Work Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --radius-card: 3px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-sand);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+  }
+
+  @media (pointer: fine) {
+    html,
+    body {
+      cursor: url('/cursor-arrow.svg') 3 3, auto;
+    }
+
+    a,
+    button,
+    select,
+    summary,
+    [role='button'],
+    label[for] {
+      cursor: url('/cursor-arrow-pointer.svg') 3 3, pointer !important;
+    }
+
+    input[type='text'],
+    input[type='email'],
+    input[type='search'],
+    input[type='tel'],
+    input[type='url'],
+    input[type='number'],
+    textarea {
+      cursor: text;
+    }
+
+    button:disabled,
+    input:disabled,
+    select:disabled,
+    textarea:disabled {
+      cursor: not-allowed !important;
+    }
+  }
+}

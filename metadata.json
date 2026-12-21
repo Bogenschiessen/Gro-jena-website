@@ -1,0 +1,6 @@
+{
+  "name": "Großjenaer Bogenschützen – SG Eintracht Großjena e.V.",
+  "description": "Offizielle Website der Sektion Bogensport der SG Eintracht Großjena e.V. – Turniere, Termine, Probetraining, Presse & Video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

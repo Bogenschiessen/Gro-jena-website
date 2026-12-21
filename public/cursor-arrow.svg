@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f7f7" />
+      <stop offset="45%" stop-color="#c9c9c7" />
+      <stop offset="100%" stop-color="#7d7e7c" />
+    </linearGradient>
+    <linearGradient id="cap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3e3e1" />
+      <stop offset="55%" stop-color="#8b8b89" />
+      <stop offset="100%" stop-color="#4e4f4d" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(3,3) rotate(-36)">
+    <!-- Subtle dark contrast outline -->
+    <path
+      d="M 0 0 Q -6.8 6.8 -8.8 14.2 L -2.9 19.6 L -2.9 26.8 L 2.9 26.8 L 2.9 19.6 L 8.8 14.2 Q 6.8 6.8 0 0 Z"
+      fill="none"
+      stroke="#1e1e1e"
+      stroke-width="3.6"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+    />
+    <!-- Metallic broadhead outer frame -->
+    <path
+      d="M 0 0 Q -6.8 6.8 -8.8 14.2 L -2.9 19.6 L 2.9 19.6 L 8.8 14.2 Q 6.8 6.8 0 0 Z"
+      fill="none"
+      stroke="url(#silver)"
+      stroke-width="2.1"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+    />
+    <!-- Inner subtle highlight edge -->
+    <path
+      d="M 0 1.4 Q -5.8 7.5 -7.5 13.8 L -2.4 18.6 L 2.4 18.6 L 7.5 13.8 Q 5.8 7.5 0 1.4 Z"
+      fill="none"
+      stroke="#ffffff"
+      stroke-opacity="0.45"
+      stroke-width="0.6"
+      stroke-linejoin="round"
+    />
+    <!-- Lower arch socket -->
+    <path
+      d="M -2.9 24.4 L -2.9 20.5 A 2.9 2.6 0 0 1 2.9 20.5 L 2.9 24.4 Z"
+      fill="none"
+      stroke="url(#silver)"
+      stroke-width="1.6"
+      stroke-linejoin="round"
+    />
+    <!-- Solid beveled base cap -->
+    <rect x="-2.9" y="23.9" width="5.8" height="2.9" rx="0.4" fill="url(#cap)" stroke="#1e1e1e" stroke-width="0.6" />
+  </g>
+</svg>
